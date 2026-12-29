@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#131112">
+<meta name="description" content="Try NamurUI’s Agent Graph and Group Chat components. Inspect an agent run or ask about Natan’s projects.">
+<title>NamurUI · Component demos</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff7945'/%3E%3Cpath d='M6 6h6l8 11V6h6v20h-6l-8-11v11H6z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Inter;font-weight:100 900;src:url(inter.woff2);font-display:swap}
+*{box-sizing:border-box}html{color-scheme:dark;background:#100f11}
+body{margin:0;color:#faf1eb;font:15px Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 38% -10%,#36211a,transparent 57%),#100f11;min-height:100vh;--text-muted:#c3b5ae}
+main{padding:29px 22px 36px;width:min(100%,804px);margin:auto}
+a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #ff995b;outline-offset:3px}
+.top,.bottom,nav,.brand,.suggest{display:flex;align-items:center}
+.top,.bottom{justify-content:space-between}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:760}.brand span,.bottom a{color:#ff935b}.brand svg{margin-right:9px}
+.person,.bottom{color:#cdbeb5;font-size:14px}.person:hover,.bottom a:hover{color:#ffe5d4}
+nav{background:#151313;border:1px solid #50382e;border-radius:13px;gap:3px;width:max-content;margin:32px 0 23px;padding:4px}
+nav a{font-size:14px;color:#ccbbb2;font-weight:570;line-height:1;padding:11px 19px;border-radius:9px}
+nav a[aria-current]{background:#ff814c;color:#221410}nav a:hover:not([aria-current]){background:#302521}
+.intro h1{font-size:clamp(28px,5vw,38px);letter-spacing:-.05em;font-weight:660;margin:0 0 8px}
+.intro p{line-height:1.5;max-width:660px;color:#cdbeb5;margin:0 0 21px}
+.box{padding:24px;border-radius:19px;background:radial-gradient(ellipse at center,#35251c,#1a1514);border:1px solid #45352d;box-shadow:0 18px 65px #08050359}
+.graph>div{margin:auto;max-width:100%!important}.graph>div>div:last-child button{background:#492c21!important;color:#ffd8be!important}
+.suggest{gap:8px;flex-wrap:wrap;margin-top:16px}
+.suggest button{color:#ffbe9e;font-size:13px;font-weight:550;border:1px solid #654332;padding:9px 12px;border-radius:20px;background:#32221a}
+.suggest button:hover{background:#4a3024}
+.bottom{padding:17px 4px}.bottom button{background:none;border:none;padding:5px 0}.bottom button:hover{color:white}
+.bottom span{font:19px system-ui;margin-right:3px;vertical-align:-1px}
+.ui-grpc__text{overflow-wrap:anywhere}
+@media(max-width:620px){main{padding:18px 12px}.box{padding:12px}nav{margin:22px 0 16px}.intro p{font-size:14px}.chat.box{padding:8px}.suggest{padding:0 3px 5px;margin-top:10px}.suggest button{font-size:12px;padding:8px 10px}.ui-grpc__field{font-size:16px!important}}
+
+.chat :is(ul,ol,p){margin:0;padding:0;list-style:none}
+.chat .ui-grpc__person .ui-grpc__state{grid-column:3}
+.chat .ui-grpc__person .ui-grpc__role{grid-column:2}
+.chat .ui-grpc__person .ui-grpc__avatar{grid-column:1}
+.chat .ui-grpc__thread{height:336px}
+.chat .ui-grpc__scroll{padding:14px}
+.chat .ui-grpc__list{gap:13px}
+.chat .ui-grpc__text{font-size:14px;line-height:1.48}
+.chat .ui-grpc__state-label{text-transform:capitalize;letter-spacing:0;font-size:10px}
+.chat .ui-grpc__state{color:#ff9a6a}
+.chat .ui-grpc__speaker .ui-grpc__role{color:#c9afa0}
+@media(max-width:630px){
+.chat .ui-grpc__roster-title,.chat .ui-grpc__person :is(.ui-grpc__role,.ui-grpc__you,.ui-grpc__state-label){display:none}
+.chat .ui-grpc__roster{padding:5px}
+.chat .ui-grpc__people{grid-template-columns:repeat(3,1fr)}
+.chat .ui-grpc__person{display:flex;gap:4px;padding:5px 2px;justify-content:center}
+.chat .ui-grpc__thread{height:380px}
+.chat .ui-grpc__text{font-size:13px}
+.chat .ui-grpc__scroll{padding:10px}
+.chat .ui-grpc__from{font-size:12px}
+.chat .ui-grpc__head{flex-wrap:wrap;gap:3px 7px}
+}
+
+.ui-aggc{--ui-aggc-link:#53443e!important;--ui-aggc-text:#dacfc6!important;--ui-aggc-muted:#b8aca7!important;--ui-aggc-pulse:#ff8042!important}
+.ui-aggc__disc{color:#fff1e5!important}
+.ui-aggc__node[data-kind="user"] .ui-aggc__disc{color:#261a17!important}
+.ui-aggc__disc:has([aria-hidden="true"]){border-color:#524540}
+.ui-aggc__node:has([aria-label^="Notion"]) svg,.ui-aggc__node:has([aria-label^="GitHub"]) svg,.ui-aggc__node:has([aria-label^="Database"]) svg,.ui-aggc__node:has([aria-label^="Coder"]) .ui-aggc__disc svg{filter:brightness(0) invert(.95)}
+.ui-aggc__call-icon svg,.ui-aggc__card-icon svg{filter:brightness(0) invert(.9)}.ui-aggc__streak{stroke-width:3!important}
+</style>
+</head><body><div id="root"></div><noscript>Enable JavaScript to try these NamurUI demos.</noscript><script src="app.js"></script></body></html>
