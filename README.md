@@ -5,26 +5,13 @@
 </picture>
 </p>
 
-I’m **Pangeran Natanael Napitupulu** from Tangerang, Indonesia. I build tools that let people inspect what an AI agent is doing and decide which actions it can take on its own.
+I’m **Pangeran Natanael Napitupulu** from Tangerang, Indonesia. I build AI tools, design React interfaces, and write offline-first software for Indonesian shops.
 
 [Portfolio repo](https://github.com/imnatann/natan-portfolio) · [WebGL shader](https://github.com/imnatann/natan-portfolio/blob/main/src/webgl/heroShader.ts) · [All repos](https://github.com/imnatann?tab=repositories)
 
-## 100 cups, two orders for 90
+## Selected projects
 
-[Order Rescue](https://github.com/imnatann/order-rescue) uses an AI agent to plan how to fill orders. What if two workers each try to reserve 90 cups when the warehouse only has 100?
-
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/reservations-still.svg">
-  <img src="./assets/reservations.svg" width="100%" alt="Inventory simulation. Order A reserves 90 cups. Only 10 remain, so order B needs a new plan.">
-</picture>
-</p>
-
-The [executor rechecks stock](https://github.com/imnatann/order-rescue/blob/e820307f48af3147ef37a91420adaa5b9a1f56f2/src/server/execution.ts#L370-L448) in the same transaction that reserves it. One worker gets 90 cups. The other has to replan. [See the concurrency test](https://github.com/imnatann/order-rescue/blob/e820307f48af3147ef37a91420adaa5b9a1f56f2/tests/execution.test.ts#L178-L232).
-
-## More projects
-
-**[NamurUI](https://github.com/imnatann/namurui)** · A React library for agent consoles. I use its [tool call card](https://github.com/imnatann/namurui/blob/main/src/namurui/tool-call-card.tsx) in Order Rescue so operators can inspect the inputs and results of each call.
+**[NamurUI](https://github.com/imnatann/namurui)** · A React library for agent consoles. Expand a [tool call card](https://github.com/imnatann/namurui/blob/main/src/namurui/tool-call-card.tsx) to see the arguments an agent sent, the result it received, and any errors.
 
 **[POS Satu](https://github.com/imnatann/pos-satu)** · An offline-first checkout for Indonesian shops. Cashiers can keep selling when the connection drops. A [local queue](https://github.com/imnatann/pos-satu/blob/master/apps/web/src/offline.ts) holds each sale until it can sync.
 
