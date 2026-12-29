@@ -9,9 +9,22 @@ I’m **Pangeran Natanael Napitupulu** from Tangerang, Indonesia. I build AI too
 
 [Portfolio repo](https://github.com/imnatann/natan-portfolio) · [WebGL shader](https://github.com/imnatann/natan-portfolio/blob/main/src/webgl/heroShader.ts) · [All repos](https://github.com/imnatann?tab=repositories)
 
-## Selected projects
+## [NamurUI](https://github.com/imnatann/namurui) · React components for AI agents
 
-**[NamurUI](https://github.com/imnatann/namurui)** · A React library for agent consoles. Expand a [tool call card](https://github.com/imnatann/namurui/blob/main/src/namurui/tool-call-card.tsx) to see the arguments an agent sent, the result it received, and any errors.
+**Agent Graph** shows five agents and the tools they use. Watch the Researcher’s calls unfold while the Coder waits for approval to push a branch.
+
+<p align="center">
+  <a href="https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/namurui-still.png">
+      <img src="./assets/namurui.gif" width="680" alt="NamurUI Agent Graph demo. Five agents connect to seven tools. The Researcher panel opens to show recent calls, timing, and cost. Open the React component source.">
+    </picture>
+  </a>
+</p>
+
+[React source](https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx) · [Demo code](https://github.com/imnatann/namurui/blob/main/src/namurui/demos/agent-graph.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
+
+## More projects
 
 **[POS Satu](https://github.com/imnatann/pos-satu)** · An offline-first checkout for Indonesian shops. Cashiers can keep selling when the connection drops. A [local queue](https://github.com/imnatann/pos-satu/blob/master/apps/web/src/offline.ts) holds each sale until it can sync.
 
