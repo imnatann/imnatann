@@ -11,18 +11,33 @@ I’m **Pangeran Natanael Napitupulu** from Tangerang, Indonesia. I build AI too
 
 ## [NamurUI](https://github.com/imnatann/namurui) · React components for AI agents
 
-**Agent Graph** shows five agents and the tools they use. Watch the Researcher’s calls unfold while the Coder waits for approval to push a branch.
+### [Try Group Chat ↗](https://imnatann.github.io/imnatann/#chat)
+
+Ask Iris and Rowan about my projects, my tech stack, or where I study. Try **“What else has he built?”** or **“Natan kuliah di mana?”** Replies are scripted, and your messages stay in the browser.
 
 <p align="center">
-  <a href="https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx">
+  <a href="https://imnatann.github.io/imnatann/#chat">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/namurui-still.png">
-      <img src="./assets/namurui.gif" width="680" alt="NamurUI Agent Graph demo. Five agents connect to seven tools. The Researcher panel opens to show recent calls, timing, and cost. Open the React component source.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chat-still.png">
+      <img src="./assets/chat.gif" width="680" alt="Open the interactive NamurUI Group Chat. A visitor asks about Natan and gets a reply about POS Satu and Asisten Riset.">
     </picture>
   </a>
 </p>
 
-[React source](https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx) · [Demo code](https://github.com/imnatann/namurui/blob/main/src/namurui/demos/agent-graph.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
+### [Explore Agent Graph ↗](https://imnatann.github.io/imnatann/#graph)
+
+Follow five agents as they call seven tools. Select **Researcher** to inspect recent calls, or pick **Coder** to see what needs approval.
+
+<p align="center">
+  <a href="https://imnatann.github.io/imnatann/#graph">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/namurui-still.png">
+      <img src="./assets/namurui.gif" width="680" alt="Open the interactive NamurUI Agent Graph. Select agents to inspect calls, timing and cost.">
+    </picture>
+  </a>
+</p>
+
+[Chat source](https://github.com/imnatann/namurui/blob/main/src/namurui/group-chat.tsx) · [Graph source](https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
 
 ## More projects
 
