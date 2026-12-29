@@ -13,6 +13,6 @@ cd demo
 node build.mjs
 ```
 
-For subsequent builds run `node build.mjs` from this directory. Edit the outer layout in `docs/index.html`. GitHub Pages serves `docs/` from the main branch. Open `docs/index.html#graph` and `docs/index.html#chat` to test the build locally before committing.
+For subsequent builds run `node build.mjs` from this directory. Edit the outer layout in `docs/index.html` and `docs/studio.css`. GitHub Pages serves `docs/` from the main branch. Open `docs/index.html#graph` and `docs/index.html#chat` to test the build locally before committing.
 
-The Inter font and React dependencies are bundled locally. Their license notices are in `docs/licenses.txt`.
+The Inter and Pixelify Sans fonts and React dependencies are bundled locally. Their license notices are in `docs/licenses.txt`.

@@ -9,22 +9,18 @@ I’m **Pangeran Natanael Napitupulu** from Tangerang, Indonesia. I build AI too
 
 [Portfolio repo](https://github.com/imnatann/natan-portfolio) · [WebGL shader](https://github.com/imnatann/natan-portfolio/blob/main/src/webgl/heroShader.ts) · [All repos](https://github.com/imnatann?tab=repositories)
 
-## [NamurUI](https://github.com/imnatann/namurui) · React components for AI agents
-
-### [Try Group Chat ↗](https://imnatann.github.io/imnatann/#chat)
-
-Ask Iris and Rowan about my projects, my tech stack, or where I study. Try **“What else has he built?”** or **“Natan kuliah di mana?”** Replies are scripted, and your messages stay in the browser.
-
-<p align="center">
+<p>
   <a href="https://imnatann.github.io/imnatann/#chat">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chat-still.png">
-      <img src="./assets/chat.gif" width="680" alt="Open the interactive NamurUI Group Chat. A visitor asks about Natan and gets a reply about POS Satu and Asisten Riset.">
+      <source media="(max-width: 560px) and (prefers-reduced-motion: reduce)" srcset="./assets/chat-pocket.png">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/chat-studio.png">
+      <source media="(max-width: 560px)" srcset="./assets/chat-pocket.webp">
+      <img src="./assets/chat-studio.webp" width="100%" alt="Open NamurUI Group Chat and ask Iris and Rowan about Natan’s projects in English or Indonesian.">
     </picture>
   </a>
 </p>
 
-[Chat source](https://github.com/imnatann/namurui/blob/main/src/namurui/group-chat.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
+[Ask about Natan ↗](https://imnatann.github.io/imnatann/#chat) · [NamurUI on GitHub](https://github.com/imnatann/namurui) · [Group Chat source](https://github.com/imnatann/namurui/blob/main/src/namurui/group-chat.tsx)
 
 ## More projects
 
