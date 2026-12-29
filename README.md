@@ -24,20 +24,7 @@ Ask Iris and Rowan about my projects, my tech stack, or where I study. Try **“
   </a>
 </p>
 
-### [Explore Agent Graph ↗](https://imnatann.github.io/imnatann/#graph)
-
-Follow five agents as they call seven tools. Select **Researcher** to inspect recent calls, or pick **Coder** to see what needs approval.
-
-<p align="center">
-  <a href="https://imnatann.github.io/imnatann/#graph">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/namurui-still.png">
-      <img src="./assets/namurui.gif" width="680" alt="Open the interactive NamurUI Agent Graph. Select agents to inspect calls, timing and cost.">
-    </picture>
-  </a>
-</p>
-
-[Chat source](https://github.com/imnatann/namurui/blob/main/src/namurui/group-chat.tsx) · [Graph source](https://github.com/imnatann/namurui/blob/main/src/namurui/agent-graph.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
+[Chat source](https://github.com/imnatann/namurui/blob/main/src/namurui/group-chat.tsx) · [All components](https://github.com/imnatann/namurui/tree/main/src/namurui)
 
 ## More projects
 
